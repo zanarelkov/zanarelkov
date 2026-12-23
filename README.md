@@ -4,6 +4,7 @@
 
 <br>
 
+<img src="https://img.shields.io/badge/Founder-Nexalyx-1f6feb?style=for-the-badge&labelColor=0d1117" alt="Founder at Nexalyx" />
 <a href="https://github.com/MiahouTeam"><img src="https://img.shields.io/badge/Lead_Developer-Miahou-1f6feb?style=for-the-badge&labelColor=0d1117" alt="Lead Developer at Miahou" /></a>
 <a href="https://vybe.moe"><img src="https://img.shields.io/badge/Co--Founder-Vybe-1f6feb?style=for-the-badge&labelColor=0d1117" alt="Co-Founder of Vybe" /></a>
 <img src="https://img.shields.io/badge/CTF_Player-OwlSec-1f6feb?style=for-the-badge&labelColor=0d1117" alt="CTF Player at OwlSec" />
